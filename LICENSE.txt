@@ -1,0 +1,46 @@
+星娘防線 Galaxy Maiden Defense
+Copyright (c) 2026 MiloJan. All rights reserved.
+
+This game is free to play in your browser (https://m9921039-ctrl.github.io/galaxy-maiden-defense-play/). The game's source code, graphics, 3D models, music, sound, level
+design and other content are NOT open source. You may not copy, share,
+modify, redistribute, re-host, resell or publish this game or any part of it,
+or use it in other projects, without prior written permission from the
+author. Viewing the code in your browser does not grant any license to use it.
+
+Third-party components keep their own licenses:
+  three.js and its add-ons (vendor/three/) - MIT License (full text below)
+
+----------------------------------------------------------------------
+
+本遊戲可以在瀏覽器免費遊玩（https://m9921039-ctrl.github.io/galaxy-maiden-defense-play/）。遊戲的程式碼、圖像、3D 模型、音樂、音效、關卡設計與其他內容
+皆非開放原始碼，作者保留所有權利。未經作者事前書面同意，不得重製、分享、
+修改、散布、轉載到其他網站、轉售或公開發表本遊戲或其任何部分，也不得用於
+其他專案。能在瀏覽器中看到程式碼，不代表取得任何使用授權。
+
+第三方元件依各自的授權條款：
+  three.js 與它的附加元件（vendor/three/）— MIT 授權（全文附在下方）
+
+----------------------------------------------------------------------
+three.js (vendor/three/) - https://github.com/mrdoob/three.js
+
+The MIT License
+
+Copyright © 2010-2022 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
